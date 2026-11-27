@@ -5,5 +5,5 @@ layout: single
 author_profile: true
 ---
 
-- **Download:** [CV (PDF)](/assets/TakumiEndo_20261027.pdf)
-- **Last updated:** October 27th, 2026
+- **Download:** [CV (PDF)](/assets/TakumiEndo_CV_web_20261127.pdf)
+- **Last updated:** November 27th, 2026
