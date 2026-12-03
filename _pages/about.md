@@ -28,7 +28,8 @@ A brief summary is shown here. For full details, see my [CV](/cv/).
 - **Computing Time Grant**, SuperMUC-NG (Leibniz Supercomputing Centre, LRZ),
   GCS Project: *Development of a Wall Model for Large Eddy Simulation with Generative
   Adversarial Networks for Applications in Vehicle Aerodynamics*,
-  0.80 million CPU core-h + 900 GPU-h, 2026–2027 (PI: T. Indinger)
+  0.80 million CPU core-h + 900 GPU-h, March 2026　–　July　2027 (PI: T. Indinger)
+- **Computing Time Grant**, CLAIX (NHR4CES, RWTH Aachen University), NHR Normal Project: Generalization of a GAN-Based LES Wall Model across Reynolds Numbers and Vehicle　Geometries: From the Ahmed Body to the DrivAer Model, 1.89 million CPU core-h, December 2026 – December 2027 (PI: T. Indinger)
 
 ## Awards
 - **Half-Exemption of JASSO Scholarship Repayment**, Japan Student Services Organization (JASSO), March 2025
