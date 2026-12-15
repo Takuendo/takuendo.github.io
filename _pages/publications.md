@@ -12,6 +12,11 @@ author_profile: true
 
 ## Conference Proceedings
 
+- **Takumi Endo**, Thomas Indinger,
+  "GAN-Based Eddy-Viscosity Wall Model for Large Eddy Simulation of Periodic Hill Flow,"
+  in *AIAA SCITECH 2027 Forum*, Orlando, FL, USA, Jan. 2027. *(accepted)*
+  [arXiv:2612.21796](https://arxiv.org/abs/2612.21796)
+
 - **Takumi Endo**, Ming Liu, Zhuchen Liu, Yusuke Yugeta, Chisachi Kato, Yosuke Hasegawa,
   "Development of GANs-based Wall Model for Large Eddy Simulation of Wall-Bounded Flow,"
   in *Proceedings of the 15th ERCOFTAC Symposium on Engineering Turbulence Modelling
@@ -34,19 +39,4 @@ author_profile: true
   Mérida, Mexico, Nov. 23–25, 2025. *(peer reviewed)*
 
 - Ayato Hirayama, Sho Watanabe, Yusuke Yugeta, **Takumi Endo**, Yosuke Hasegawa,
-  "Shape optimization of flow around a two-dimensional body using a PINN with boundary conditions imposed as hard constraints,"
-  *JSFM Annual Meeting 2025*, Osaka, Japan, Sep. 2025.
-
-- **Takumi Endo**, Ming Liu, Zhuchen Liu, Yusuke Yugeta, Chisachi Kato, Yosuke Hasegawa,
-  "Application of GANs to the Development of Wall Models for LES and Evaluation of Their Predictive Performance,"
-  *40th IIS TSFD Symposium*, Tokyo, Japan, Mar. 2025.
-
-- **Takumi Endo**, Ming Liu, Zhuchen Liu, Yusuke Yugeta, Chisachi Kato, Yosuke Hasegawa,
-  "Development of Wall Model for Large Eddy Simulation Using Generative Adversarial Networks,"
-  *38th CFD Symposium*, Tokyo, Japan, Dec. 2024.
-
-## Profiles
-
-For the most up-to-date list, please also see:
-- [Google Scholar](https://scholar.google.co.jp/citations?user=QqmHslIAAAAJ&hl=ja)
-- [ORCID](https://orcid.org/0009-0007-2227-5848)
+  "Shape optimization of flow around a
